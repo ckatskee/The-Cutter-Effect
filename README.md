@@ -14,10 +14,10 @@ the fall, the FC had become one of my better pitches. This made me
 curious if pitchers at the professional level had seen similar results
 or if I had just gotten lucky.
 
-**Does adding an FC to a pitcher’s arsenal make their FB more
+**Does adding an cutter to a pitcher’s arsenal make their fastball more
 effective?** The main question I wanted to answer was whether adding an
-FC makes a pitcher’s FB more effective. I wanted to look at this at the
-MLB level and then circle back to my own numbers.
+cutter makes a pitcher’s fastball more effective. I wanted to look at
+this at the MLB level and then circle back to my own numbers.
 
 For this project, I am mainly looking at whiff percentage, which is just
 how often a hitter swings and misses out of all the swings they take.
